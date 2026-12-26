@@ -1,4 +1,4 @@
-# Week 03: College placement dashboard
+# git College placement dashboard
 
 React, React Router and Vite. Needs Node.js 22.12 or newer.
 
