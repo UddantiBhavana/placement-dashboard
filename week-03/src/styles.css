@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap');
+:root { font-family: Manrope, system-ui, sans-serif; color: #1c2140; background: #eef0fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #28215c; color: #fff; padding: 1rem max(1rem, calc((100% - 56rem) / 2)); display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; }
+header strong { font-size: 1.2rem; font-weight: 800; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem; }
+nav a { color: #d8d5ff; text-decoration: none; padding: .5rem .9rem; border-radius: 2rem; }
+nav a.active { background: #fff; color: #28215c; font-weight: 800; }
+main { max-width: 58rem; margin: auto; padding: 1.5rem 1rem; }
+h1 { font-size: 2.2rem; font-weight: 800; }
+h3 { margin: 0 0 .2rem; }
+dl { display: flex; flex-wrap: wrap; gap: 1rem; }
+dl div { flex: 1 1 12rem; padding: 1.5rem; border-radius: 1rem; background: #4f46c8; color: #fff; }
+dl div:nth-child(2) { background: #ffc857; color: #3b2a00; }
+dl div:nth-child(3) { background: #146c4e; }
+dl div:nth-child(4) { background: #a4262c; }
+dd { margin: .25rem 0 0; font-size: 3.5rem; font-weight: 800; }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem; background: #fff; padding: 1.25rem; border-radius: 1rem; }
+label { display: grid; gap: .35rem; font-weight: 600; }
+input, select, button { font: inherit; padding: .65rem .8rem; border-radius: .5rem; border: 1px solid #b9bcdc; background: #fff; color: inherit; }
+button { align-self: end; background: #4f46c8; color: #fff; border-color: #4f46c8; font-weight: 800; cursor: pointer; }
+button:hover { background: #3b33a8; }
+:focus-visible { outline: 3px solid #e08a00; outline-offset: 2px; }
+[role=alert] { grid-column: 1 / -1; color: #a4161a; margin: 0; }
+.filter { margin: 1.5rem 0; max-width: 14rem; }
+ul { list-style: none; padding: 0; }
+li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; background: #fff; margin-bottom: .75rem; padding: 1rem 1.25rem; border-radius: .75rem; border-left: .5rem solid #7a80b0; }
+li[data-status=Interview] { border-color: #e9a100; }
+li[data-status=Selected] { border-color: #1d9a6c; }
+li[data-status=Rejected] { border-color: #c8363c; }
+table { width: 100%; background: #fff; border-radius: 1rem; border-collapse: collapse; }
+th, td { text-align: left; padding: 1rem 1.25rem; border-bottom: 1px solid #eef0fb; }
