@@ -1,4 +1,4 @@
-# git College placement dashboard
+# College placement dashboard
 
 React, React Router and Vite. Needs Node.js 22.12 or newer.
 
