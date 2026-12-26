@@ -31,3 +31,5 @@ li[data-status=Selected] { border-color: #1d9a6c; }
 li[data-status=Rejected] { border-color: #c8363c; }
 table { width: 100%; background: #fff; border-radius: 1rem; border-collapse: collapse; }
 th, td { text-align: left; padding: 1rem 1.25rem; border-bottom: 1px solid #eef0fb; }
+label { grid-template-columns: minmax(0, 1fr); }
+input, select { width: 100%; min-width: 0; }

@@ -41,12 +41,12 @@ try {
   await page.goForward(); assert.match(page.url(), /profile$/);
   pass('back/forward work and filter is kept');
 
-  await go('Applications'); await shot('applications');
+  await go('Applications'); await page.getByRole('heading', { name: 'Applications' }).waitFor();
   await page.getByLabel('Company').fill('Zoho');
   await page.getByLabel('Role').fill('Intern');
   await page.getByRole('button', { name: 'Add application' }).click();
   await page.getByLabel('Show status').selectOption('All');
-  assert.equal(await page.locator('li').count(), 5); pass('form and filter work after route changes');
+  assert.equal(await page.locator('li').count(), 5); pass('form and filter work after route changes'); await shot('applications');
 
   await page.reload(); assert.equal(await page.locator('li').count(), 5); pass('data persists on reload');
   await page.goto(`${url}/nope`);
