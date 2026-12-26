@@ -48,3 +48,13 @@ The application list (non-sensitive sample data) is saved in `localStorage`. Cle
 ## Dependencies
 - App: `react`, `react-dom`, `react-router-dom`
 - Development and testing: `vite`, `@vitejs/plugin-react`, `playwright`
+
+## Limitations
+- No login; the Profile page shows fixed sample data.
+- Data is stored in one browser only and is not shared between devices.
+- Applications can be added and their status changed, but not edited or deleted.
+- The status filter resets when the page is refreshed.
+- Automated tests run in Chromium only.
+
+## Test output
+See [test-output.txt](test-output.txt).

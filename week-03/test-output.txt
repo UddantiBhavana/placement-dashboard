@@ -1,0 +1,11 @@
+
+> test:e2e
+> node scripts/e2e.mjs
+
+PASS empty and blank input rejected
+PASS duplicate company gets a distinct ID
+PASS status update changes one item and counts across routes
+PASS back/forward work and filter is kept
+PASS form and filter work after route changes
+PASS data persists on reload
+PASS not-found route
